@@ -27,7 +27,7 @@ The For loop is initiated with i = 1, j is set to 0 (i-1), and temp is set 4 (ar
 
 ### pass 2
 
-In the for loop i = 2, j is set to 1, and temp is set 23.  In the While loop 23 is greater than 8 so the loop is terminated.
+In the for loop i = 2, j is set to 1, and temp is set 23.  In the While loop 23 is greater than 8 so the loop is terminated.  The value in temp is assigned to arr[j+1] aka arr[i] (it doesn't move).
 
 | j | i | arr[j] | temp |        arr        |
 |---|---|--------|------|-------------------|
@@ -40,3 +40,11 @@ In the for loop i = 3, j is set to 2, and temp is set 42.  In the While loop 42 
 | j | i | arr[j] | temp |        arr        |
 |---|---|--------|------|-------------------|
 | 2 | 3 |   23   |  42  | [4,8,23,42,16,15] |
+
+### pass 4
+
+In the for loop i = 4, j is set to 3, and temp is set 16.  In the While loop at index 0 is greater than 4, 8 is placed into index 1 and j is set to -1.
+
+| j | i | arr[j] | temp |        arr        |
+|---|---|--------|------|-------------------|
+| 3 | 4 |   42   |  16  | [4,8,16,23,42,15] |
