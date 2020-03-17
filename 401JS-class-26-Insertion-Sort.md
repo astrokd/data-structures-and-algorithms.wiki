@@ -43,8 +43,16 @@ In the for loop i = 3, j is set to 2, and temp is set 42.  In the While loop 42 
 
 ### pass 4
 
-In the for loop i = 4, j is set to 3, and temp is set 16.  In the While loop at index 0 is greater than 4, 8 is placed into index 1 and j is set to -1.
+In the for loop i = 4, j is set to 3, and temp is set 16.  In the While loop 42 at index 3 is greater than 16, 42 is placed into index 4 and j is set to 2.  The number 23 at index 2 is greater than 16, 23 is placed into index 3.  The while loop ends with 16 greater than 8.  The number 16 (temp) is placed at index 2.
 
 | j | i | arr[j] | temp |        arr        |
 |---|---|--------|------|-------------------|
-| 3 | 4 |   42   |  16  | [4,8,16,23,42,15] |
+| 3 | 4 |   42   |  16  | [4,8,23,16,42,15] |
+| 2 | 4 |   23   |  16  | [4,8,16,23,42,15] |
+
+### pass 5
+| j | i | arr[j] | temp |        arr        |
+|---|---|--------|------|-------------------|
+| 4 | 5 |   42   |  15  | [4,8,23,16,15,42] |
+| 3 | 5 |   23   |  15  | [4,8,16,15,23,42] |
+| 2 | 5 |   16   |  15  | [4,8,15,16,23,42] |
