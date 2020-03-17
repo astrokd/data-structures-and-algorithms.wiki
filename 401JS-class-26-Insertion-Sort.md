@@ -56,3 +56,8 @@ In the for loop i = 4, j is set to 3, and temp is set 16.  In the While loop 42 
 | 4 | 5 |   42   |  15  | [4,8,23,16,15,42] |
 | 3 | 5 |   23   |  15  | [4,8,16,15,23,42] |
 | 2 | 5 |   16   |  15  | [4,8,15,16,23,42] |
+
+## Efficency
+
+  - Time O(n^n). looping through the array n times .
+  - Space O(1). the arr is sorted in place and the value being sorted is held until it is placed.
