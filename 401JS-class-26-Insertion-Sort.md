@@ -18,6 +18,9 @@ InsertionSort(int[] arr)
 Input Array: `[8,4,23,42,16,15]`
 
 ### Pass 1
-| j | i | arr[j] | temp | arr |
-|---|---|---|---|---|
-| 0 | 1 | 8 | 4 | [4,8,23,42,16,15] |
+
+The For loop is initiated with i = 1, j is set to 0 (i-1), and temp is set 4 (arr[i].  In the While loop The number 8 at index 0 is greater than 4, 8 is placed into the index 1 and j is set to -1, 4 in index 0
+
+| j | i | arr[j] | temp |        arr        |
+|---|---|--------|------|-------------------|
+| 0 | 1 |    8   |   4  | [4,8,23,42,16,15] |
