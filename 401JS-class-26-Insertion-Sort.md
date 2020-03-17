@@ -18,8 +18,6 @@ InsertionSort(int[] arr)
 Input Array: `[8,4,23,42,16,15]`
 
 ### Pass 1
-| j | i | temp | arr[j] | arr |
+| j | i | arr[j] | temp | arr |
 |---|---|---|---|---|
-| 0 | 1 |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| 0 | 1 | 8 | 4 | [4,8,23,42,16,15] |
