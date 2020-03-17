@@ -19,8 +19,24 @@ Input Array: `[8,4,23,42,16,15]`
 
 ### Pass 1
 
-The For loop is initiated with i = 1, j is set to 0 (i-1), and temp is set 4 (arr[i].  In the While loop The number 8 at index 0 is greater than 4, 8 is placed into the index 1 and j is set to -1, 4 in index 0
+The For loop is initiated with i = 1, j is set to 0 (i-1), and temp is set 4 (arr[i]).  In the While loop the number 8 at index 0 is greater than 4, 8 is placed into index 1 and j is set to -1.  This while loop ends and 4 (temp) is placed in index 0.
 
 | j | i | arr[j] | temp |        arr        |
 |---|---|--------|------|-------------------|
 | 0 | 1 |    8   |   4  | [4,8,23,42,16,15] |
+
+### pass 2
+
+In the for loop i = 2, j is set to 1, and temp is set 23.  In the While loop 23 is greater than 8 so the loop is terminated.
+
+| j | i | arr[j] | temp |        arr        |
+|---|---|--------|------|-------------------|
+| 1 | 2 |   8    |  23  | [4,8,23,42,16,15] |
+
+### pass 3
+
+In the for loop i = 3, j is set to 2, and temp is set 42.  In the While loop 42 is greater than 23 so the loop is terminated.
+
+| j | i | arr[j] | temp |        arr        |
+|---|---|--------|------|-------------------|
+| 2 | 3 |   23   |  42  | [4,8,23,42,16,15] |
