@@ -5,7 +5,7 @@ Review the pseudocode below, then trace the algorithm by stepping through the pr
 Once you are done with your article, code a working, tested implementation of Merge Sort based on the pseudocode provided.
 
 Pseudo Code
-
+```
 ALGORITHM Mergesort(arr)
     DECLARE n <-- arr.length
            
@@ -39,6 +39,7 @@ ALGORITHM Merge(left, right, arr)
        set remaining entries in arr to remaining values in right
     else
        set remaining entries in arr to remaining values in left
+```
 
 Sample Arrays
 In your blog article, visually show the output of processing this input array:
