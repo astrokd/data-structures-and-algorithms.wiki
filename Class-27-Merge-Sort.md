@@ -66,3 +66,6 @@ Submit a link to a pull request that contains your completed version of BLOG.md 
 
 Stretch Goal
 Share your article on LinkedIn, so that your network knows how awesome you are
+
+
+[https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-29/interview-01.html](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-29/interview-01.html)
